@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# generated index-stream traces (mutable run state; regenerable from
+# traces/_inputs/ + traces/gen_*.py; guards regenerate what they need)
+traces/*/*.txt
+
+# hardware flow outputs (PDK fetched by hw/scripts/get_asap7.sh)
+hw/pdk/
+hw/netlist/
+hw/reports/
+*.vcd
+
+# simulator output dirs (upstream main() writes here)
+pysim/
+
+# OS noise
+.DS_Store
