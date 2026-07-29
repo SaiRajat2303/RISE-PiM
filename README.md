@@ -1,4 +1,4 @@
-#RISE-PiM
+##RISE-PiM 
 
 Evaluation artifact for **RISE-PIM** (Row Index Selective Activation and
 Early-Exit for LUT-based Processing-In-Memory), including the
