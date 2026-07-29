@@ -1,0 +1,7 @@
+{
+  "t_hit_ns": 17.31,
+  "t_miss_ns": 3.39,
+  "e_tick_nj": 0.0,
+  "e_query_nj": 0.0,
+  "_comment": "Interim values from RISE-PIM V4 (Genus 90nm -> Stillmaker 22nm scaling). The ASAP7/OpenSTA flow in hw/ replaces this file; e_tick_nj / e_query_nj are the E_overhead terms of Eq. 5 (defect D1/D6) and MUST be nonzero in the final artifact."
+}
