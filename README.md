@@ -1,4 +1,4 @@
-# rise-pim-eval
+#RISE-PiM
 
 Evaluation artifact for **RISE-PIM** (Row Index Selective Activation and
 Early-Exit for LUT-based Processing-In-Memory), including the
@@ -17,8 +17,7 @@ number is separated from it by an explicit, guarded boundary.
 3. **Conservative by construction.** A missing trace makes RISE-PIM assume
    a full sweep and therefore *lose* to the baseline -- absent data can
    never flatter a result (guarded).
-4. **Claims are guards.** Every property stated in the paper exists here
-   as an executable assertion first.
+
 
 ## Quickstart
 
@@ -74,11 +73,7 @@ swap before public release or accept the customary-research-use status).
 
 ## Citing
 
-This artifact builds on pLUTo; if you use it, cite both RISE-PIM (reference
-TBD, under submission) and:
-
-    J. D. Ferreira et al., "pLUTo: Enabling Massively Parallel Computation
-    in DRAM via Lookup Tables," MICRO 2022.
+Cite RISE-PIM (reference TBD)
 
 ## Roadmap
 
