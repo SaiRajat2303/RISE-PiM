@@ -1,0 +1,29 @@
+# ============================================================================
+# synth.ys -- Yosys synthesis of rise_pim_ctrl onto ASAP7 (RVT, TT corner)
+#
+# Driven by environment variables (see Makefile):
+#   ELEMS  : NUM_ELEMS parameter (query elements). 64 = fast demo,
+#            512 = medium, 7281 = full 8kB-row configuration.
+#   IDXW   : IDX_W parameter (log2 of LUT rows). 9 -> 512-row LUTs.
+#   LIB    : merged ASAP7 liberty file.
+#   OUT    : output gate-level netlist path.
+#   RPT    : area/stat report path.
+# ============================================================================
+
+read_verilog -sv rtl/rise_pim_ctrl.v
+chparam -set NUM_ELEMS __ELEMS__ -set IDX_W __IDXW__ rise_pim_ctrl
+hierarchy -check -top rise_pim_ctrl
+
+# generic synthesis
+synth -top rise_pim_ctrl -flatten
+
+# technology mapping: flops first, then combinational via ABC
+dfflibmap -liberty __LIB__
+abc -liberty __LIB__ -D 100
+opt_clean -purge
+
+# reports
+tee -o __RPT__ stat -liberty __LIB__
+
+# gate-level netlist for OpenSTA
+write_verilog -noattr -noexpr __OUT__
