@@ -1,4 +1,4 @@
-# traces/ -- Phase C landing zone
+# traces
 
 One file per workload/layer: newline-delimited batches, each batch a
 space-separated list of LUT indices (one row-buffer's worth of queries).
@@ -17,7 +17,7 @@ Traced for paper results:
   Salsa20, VMPC           -- cipher-table streams (adversarial E5; VC,VS -> 1)
   VGG16, LSTM (new)       -- new skeletons + Brevitas traces (plan 2.2)
 
-Baseline-context only (stated honestly in the paper, never claimed):
+Baseline-context only:
   VecAdd4_KSA, VecAdd8    -- ZERO pLUTo ops (pure bitwise); nothing for
                              RISE-PIM to accelerate
   CRC8/16/32              -- serial Reduction-bound per pLUTo's own paper
