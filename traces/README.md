@@ -24,5 +24,4 @@ Baseline-context only:
   VecMul*, BitCount*      -- optional arithmetic representatives
 
 File layout: traces/<workload>/<instruction_ix>.txt
-Guards: tests/test_workload_smoke.py pins the skeleton census and the
-conservative fallback (no trace => RISE cannot beat GMC).
+Guards: tests/test_workload_smoke.py 
