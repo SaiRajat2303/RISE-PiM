@@ -1,0 +1,13 @@
+{
+ "d_hit_ns": 3.1499999999999986,
+ "t_miss_ns": 3.39,
+ "e_tick_nj": 0.00011299444693775174,
+ "e_hit_nj": 0.05302274081321665,
+ "e_query_nj": 0.3735807787346629,
+ "_provenance": {
+  "timing": "legacy paper constants (Genus 90 nm, scaled to 22 nm); cross-checked by hw/ ASAP7 flow",
+  "energy": "first-order estimate from ASAP7 liberty, scaled by kappa_e=9.24; see flow/make_constants.py",
+  "asap7_path_ps": 457.66,
+  "kappa_t_implied": 7.407245553467639
+ }
+}
